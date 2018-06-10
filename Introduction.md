@@ -1,4 +1,4 @@
-## **1. Project introduction**  
+## **Project introduction**  
 __Problem__:
 1. Hard billiards rule for beginners
 2. Discomfort to calculate score manually in Billiards which score change frequently
